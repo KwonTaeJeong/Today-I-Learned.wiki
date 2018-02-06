@@ -1,0 +1,4 @@
+delete 삭제하려는 테이블
+  FROM 검색하려는 테이블 inner join 검색하려는 테이블에 조인하는 테이블
+  on 연결고리
+  WHERE 조건
